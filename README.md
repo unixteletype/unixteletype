@@ -7,11 +7,14 @@ nix develop
 npm ci
 npm run dev
 ```
-Edit app/page.jsx and app/globals.css. Development runs on localhost only.
+Edit app/page.tsx and app/globals.css. Development runs on localhost only.
 Use npm only for project-local JavaScript dependencies; Node and the reproducible runtime are provided by Nix. Never commit node_modules, .next or secrets.
+
+All authored web source and configuration must be TypeScript (.ts/.tsx). Strict type checking and the source guard are required for every build. Generated JavaScript is only build output.
 
 ## Test
 ```sh
+nix develop -c npm run typecheck
 nix flake check
 nix build
 ```
