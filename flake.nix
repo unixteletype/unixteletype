@@ -13,7 +13,7 @@
           pname = "unixteletype";
           version = "0.1.0";
           src = pkgs.lib.cleanSource ./.;
-          npmDepsHash = "sha256-Dhqx70YoGL3iXxzF9PoIsFwN8RGiPObYqgcq6HnFQNA=";
+          npmDepsHash = "sha256-HxqOpGvojz9MZznahIaVS7F1L0FwZLPqXeSn+keT8V8=";
           nodejs = pkgs.nodejs_24;
           NEXT_TELEMETRY_DISABLED = "1";
           nativeBuildInputs = [ pkgs.makeWrapper ];
