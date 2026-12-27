@@ -18,3 +18,5 @@ nix build
 When changing npm dependencies, regenerate package-lock.json and update npmDepsHash in flake.nix (Nix reports the expected hash on a deliberate fakeHash build). CI tests both architectures and the runtime HTTP health, canonical URL, assets and discovery files.
 
 Production uses the standalone package and NixOS services, not npm install on the server. Submit changes to main through GitHub; tested website revisions are promoted by the infrastructure workflow. Keep /api/health available for deployment checks. Read the infrastructure repository for promotion status and rollback.
+
+Open http://127.0.0.1:3100/ for the local editor preview. The server checks use a separate port, so they do not interrupt it.
