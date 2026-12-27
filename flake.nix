@@ -13,10 +13,11 @@
           pname = "unixteletype";
           version = "0.1.0";
           src = pkgs.lib.cleanSource ./.;
-          npmDepsHash = "sha256-h3W5cbVEq4LEJ/gU9FmEglY/dm5umhcfhTIrevf98gY=";
+          npmDepsHash = "sha256-Dhqx70YoGL3iXxzF9PoIsFwN8RGiPObYqgcq6HnFQNA=";
           nodejs = pkgs.nodejs_24;
           NEXT_TELEMETRY_DISABLED = "1";
           nativeBuildInputs = [ pkgs.makeWrapper ];
+          preBuild = "npm run typecheck";
           installPhase = ''
             runHook preInstall
             mkdir -p "$out/lib/site" "$out/bin"
