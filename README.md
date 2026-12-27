@@ -1,9 +1,20 @@
 # Unixteletype
+Full Next.js App Router application for https://www.unixteletype.xyz/.
 
-The standalone, Nix-packaged source of https://www.unixteletype.xyz/.
+## Develop on your Mac
+```sh
+nix develop
+npm ci
+npm run dev
+```
+Edit app/page.jsx and app/globals.css. Development runs on localhost only.
+Use npm only for project-local JavaScript dependencies; Node and the reproducible runtime are provided by Nix. Never commit node_modules, .next or secrets.
 
-- `nix build`: produce static website files in `result/`.
-- `nix flake check`: check the canonical URL and discovery files.
-- `nix develop` is not required; edit files in `site/`.
+## Test
+```sh
+nix flake check
+nix build
+```
+When changing npm dependencies, regenerate package-lock.json and update npmDepsHash in flake.nix (Nix reports the expected hash on a deliberate fakeHash build). CI tests both architectures and the runtime HTTP health, canonical URL, assets and discovery files.
 
-NixOS consumes the pinned package; this repository contains no server credentials.
+Production uses the standalone package and NixOS services, not npm install on the server. Submit changes to main through GitHub; tested website revisions are promoted by the infrastructure workflow. Keep /api/health available for deployment checks. Read the infrastructure repository for promotion status and rollback.
