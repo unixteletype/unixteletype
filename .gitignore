@@ -6,3 +6,4 @@ result-*
 
 next-env.d.ts
 *.tsbuildinfo
+.vscode
