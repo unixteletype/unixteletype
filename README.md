@@ -1,7 +1,7 @@
 # Unixteletype
 Full Next.js App Router application for [`unixteletype`](https://unixteletype.xyz).
 
-## Develop on your Mac
+## Develop
 ```sh
 nix develop
 npm ci
