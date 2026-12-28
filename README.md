@@ -1,14 +1,19 @@
-## Hi there 👋
+## Hello there 👋
 
-**unixteletype/unixteletype** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Jose Alvarez, from Veracruz, Mexico. 🌊
 
-Here are some ideas to get you started:
+I'm interested in mathematics, computer science, music, and the
+occasional rabbit hole.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+I enjoy tinkering with Unix systems, writing software, and learning
+how things work.
+
+This is my little corner of the internet, where I share experiments,
+personal projects, and things I'm learning along the way.
+
+I'm always happy to exchange ideas and learn from others.
+
+- 🌐 [unixteletype.xyz](https://unixteletype.xyz) — My personal website
+- 🥁 [drummemory.com](https://drummemory.com) — Drum Memory
+
+Thanks for stopping by. Be kind and stay curious.
