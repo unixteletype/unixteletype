@@ -1,4 +1,4 @@
-# Unixteletype
+# unixteletype
 Full Next.js App Router application for [`unixteletype`](https://unixteletype.xyz).
 
 ## Develop
