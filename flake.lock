@@ -37,10 +37,28 @@
         "type": "github"
       }
     },
+    "platform": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798586579,
+        "narHash": "sha256-1NoXBVjzR08h1CpugS4Fk2TC92lhAY4qozNM/jBAy9E=",
+        "owner": "unixteletype",
+        "repo": "nixos",
+        "rev": "f6e07235eb39afaceb3f8d212e3318c05f121566",
+        "type": "github"
+      },
+      "original": {
+        "owner": "unixteletype",
+        "repo": "nixos",
+        "rev": "f6e07235eb39afaceb3f8d212e3318c05f121566",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "flake-parts": "flake-parts",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "platform": "platform"
       }
     }
   },
