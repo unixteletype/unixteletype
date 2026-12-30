@@ -1,8 +1,10 @@
-# Unixteletype website
+# Website architecture
 
-Keep website source independent from host configuration. The static package
-is immutable and buildable on aarch64-darwin and x86_64-linux. NixOS pins
-the GitHub revision and serves its output with the existing Nginx tunnel.
-The bare domain permanently redirects to www and preserves the two Matrix
-discovery endpoints. No billing, credential, tunnel, or other website changes.
-The existing placeholder is the initial content; redesign is separate.
+The Next.js App Router serves the homepage and a dynamic health route.
+The standalone package includes the static assets and discovery files.
+The infrastructure flake pins this repository independently. Its source-only
+platform input provides the build and tests without evaluating any hosts.
+
+Experimental releases may advance automatically once both native checks and the composed host pass.
+
+See [website operations](https://github.com/unixteletype/nixos/blob/main/docs/websites.md).
